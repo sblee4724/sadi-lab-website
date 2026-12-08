@@ -128,7 +128,7 @@
     "join": true,
     "partners": false,
     "popup": false,
-    "recruitBox": true,
+    "recruitBox": false,
     "gallery": false,
     "methods": false,
     "news": true,
